@@ -1,0 +1,17 @@
+[package]
+name = "obsidian-network"
+description = "Peer-to-peer networking layer for the OBSIDIAN blockchain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+obsidian-types = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+libp2p = { workspace = true }

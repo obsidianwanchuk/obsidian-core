@@ -1,0 +1,16 @@
+[package]
+name = "obsidian-privacy"
+description = "zk-SNARK circuit definitions and proof generation for OBSIDIAN"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+obsidian-types = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+serde = { workspace = true }
+sha2 = { workspace = true }
+rand = { workspace = true }

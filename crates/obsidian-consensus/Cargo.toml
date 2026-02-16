@@ -1,0 +1,16 @@
+[package]
+name = "obsidian-consensus"
+description = "Proof-of-Stake consensus engine with Bitcoin anchoring for OBSIDIAN"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+obsidian-types = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+serde = { workspace = true }
+rand = { workspace = true }
+sha2 = { workspace = true }

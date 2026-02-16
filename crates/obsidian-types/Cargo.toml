@@ -1,0 +1,18 @@
+[package]
+name = "obsidian-types"
+description = "Shared types, primitives, and trait definitions for the OBSIDIAN blockchain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+thiserror = { workspace = true }
+bytes = { workspace = true }
+ed25519-dalek = { workspace = true }
+rand = { workspace = true }
+serde_json = { workspace = true }
